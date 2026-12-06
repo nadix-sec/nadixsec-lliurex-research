@@ -1,6 +1,6 @@
 <div align="center">
 
-# Verdigris Security Research
+# Nadixsec Lliurex Research
 
 **Independent research into practical system security.**
 
@@ -14,10 +14,14 @@
 
 ## Mission
 
-Verdigris Security Research is an independent initiative documenting hands-on
+Nadix Lliurex Research is an independent initiative documenting hands-on
 cybersecurity research: vulnerability analysis, system hardening concepts, and
 the practice of responsible disclosure. The goal is to produce clear,
 well-reasoned technical writing — not sensational headlines.
+
+## What is Lliurex?
+
+LliureX is a free, Linux-based operating system developed by the Generalitat Valenciana (the regional government of Valencia, Spain) specifically for the educational system in the Valencian Community. It combines a complete operating system with pre-installed software and tools designed for teaching, studying, and managing classrooms and schools.
 
 ## Research Objectives
 
@@ -50,7 +54,7 @@ well-reasoned technical writing — not sensational headlines.
 
 | Case | Status | Summary |
 |------|--------|---------|
-| [CASE-001](CASE-STUDIES/CASE-001.md) | ⏳ Pending coordinated disclosure | Authorization logic flaw in a plugin-based remote system management component. Technical details withheld pending vendor coordination. |
+| [CASE-001](CASE-STUDIES/Lliurex-Valencia-001.md) | ⏳ Pending coordinated disclosure | Authorization logic flaw in a plugin-based remote system management component. Technical details withheld pending vendor coordination. |
 
 ## Documentation
 
@@ -62,5 +66,4 @@ well-reasoned technical writing — not sensational headlines.
 
 ## Publication Status
 
-This repository is under active development. Case studies are only published
-once it is safe to do so under the project's responsible disclosure policy.
+This repository is under active development.
