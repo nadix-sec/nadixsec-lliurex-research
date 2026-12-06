@@ -11,6 +11,12 @@
 </div>
 
 ---
+## What is Lliurex?
+
+LliureX is a free, Linux-based operating system developed by the Generalitat Valenciana (the regional government of Valencia, Spain) specifically for the educational system in the Valencian Community. It combines a complete operating system with pre-installed software and tools designed for teaching, studying, and managing classrooms and schools.
+github.com/lliurex
+lliurex.net
+lliurex@gva.es
 
 ## Mission
 
@@ -19,9 +25,7 @@ cybersecurity research: vulnerability analysis, system hardening concepts, and
 the practice of responsible disclosure. The goal is to produce clear,
 well-reasoned technical writing — not sensational headlines.
 
-## What is Lliurex?
 
-LliureX is a free, Linux-based operating system developed by the Generalitat Valenciana (the regional government of Valencia, Spain) specifically for the educational system in the Valencian Community. It combines a complete operating system with pre-installed software and tools designed for teaching, studying, and managing classrooms and schools.
 
 ## Research Objectives
 
