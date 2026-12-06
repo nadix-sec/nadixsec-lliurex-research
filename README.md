@@ -58,14 +58,13 @@ well-reasoned technical writing — not sensational headlines.
 
 | Case | Status | Summary |
 |------|--------|---------|
-| [CASE-001](CASE-STUDIES/Lliurex-Valencia-001.md) | ⏳ Pending coordinated disclosure | Authorization logic flaw in a plugin-based remote system management component. Technical details withheld pending vendor coordination. |
+| [CASE-001](CASE-STUDIES/Lliurex-Valencia-001) | ⏳ Pending coordinated disclosure | Authorization logic flaw in a plugin-based remote system management component. Technical details withheld pending vendor coordination. |
 
 ## Documentation
 
 - [About this project](ABOUT.md)
 - [Research methodology](RESEARCH/METHODOLOGY.md)
 - [Ethics policy](RESEARCH/ETHICS.md)
-- [Responsible disclosure policy](RESEARCH/RESPONSIBLE-DISCLOSURE.md)
 - [Disclosure timeline](DISCLOSURE/TIMELINE.md)
 
 ## Publication Status
