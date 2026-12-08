@@ -1,6 +1,6 @@
 ## Reproduction Procedure
 
-### 1. Test environment
+### 1. Environment
 
 - **Operating system:** LliureX
 - **Component:** N4D.
